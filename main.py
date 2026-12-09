@@ -5,6 +5,7 @@ Writes one fixed 194-character, two-sentence horror text to an output file.
 Standard library only, no network, no randomness, deterministic.
 """
 
+# Writes the fixed two-sentence AI-horror entry to the grader's output path.
 import os
 import sys
 
